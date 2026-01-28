@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campaña Marketing - Ecommerce Electrónica 2026</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-slide { animation: slideIn 0.5s ease-out; }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 min-h-screen text-white p-6">
+    <div class="max-w-7xl mx-auto">
+        <!-- Header -->
+        <div class="mb-8 animate-slide">
+            <h1 class="text-5xl font-bold mb-3 bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
+                🚀 Campaña Marketing Electrónica
+            </h1>
+            <p class="text-xl text-slate-300">Estrategia completa para aumentar ventas en 2026</p>
+            <div class="mt-4 flex gap-4 flex-wrap">
+                <span class="px-4 py-2 bg-cyan-500/20 rounded-full text-cyan-300 text-sm">✨ Con tendencias actuales</span>
+                <span class="px-4 py-2 bg-purple-500/20 rounded-full text-purple-300 text-sm">📊 Métricas incluidas</span>
+                <span class="px-4 py-2 bg-blue-500/20 rounded-full text-blue-300 text-sm">🎯 Enfocada en conversión</span>
+            </div>
+        </div>
+
+        <!-- Tabs Navigation -->
+        <div class="bg-slate-800/50 backdrop-blur-lg rounded-2xl p-2 mb-6 shadow-2xl border border-slate-700">
+            <div class="flex flex-wrap gap-2">
+                <button onclick="switchTab('overview')" class="tab-btn px-6 py-3 rounded-xl font-semibold transition-all hover:scale-105 bg-gradient-to-r from-cyan-500 to-blue-600 text-white">
+                    📋 Resumen
+                </button>
+                <button onclick="switchTab('strategy')" class="tab-btn px-6 py-3 rounded-xl font-semibold transition-all hover:scale-105 bg-slate-700 text-slate-300">
+                    🎯 Estrategias
+                </button>
+                <button onclick="switchTab('calendar')" class="tab-btn px-6 py-3 rounded-xl font-semibold transition-all hover:scale-105 bg-slate-700 text-slate-300">
+                    📅 Calendario
+                </button>
+                <button onclick="switchTab('channels')" class="tab-btn px-6 py-3 rounded-xl font-semibold transition-all hover:scale-105 bg-slate-700 text-slate-300">
+                    📱 Canales
+                </button>
+                <button onclick="switchTab('kpis')" class="tab-btn px-6 py-3 rounded-xl font-semibold transition-all hover:scale-105 bg-slate-700 text-slate-300">
+                    📈 KPIs
+                </button>
+            </div>
+        </div>
+
+        <!-- Content Sections -->
+        <div class="space-y-6">
+            <!-- Overview Tab -->
+            <div id="overview" class="tab-content active animate-slide">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <!-- Objetivo -->
+                    <div class="bg-gradient-to-br from-cyan-500/10 to-blue-500/10 backdrop-blur-lg rounded-2xl p-6 border border-cyan-500/30 shadow-xl">
+                        <h2 class="text-2xl font-bold mb-4 flex items-center gap-2">
+                            🎯 Objetivo Principal
+                        </h2>
+                        <div class="text-4xl font-bold text-cyan-400 mb-2">+40%</div>
+                        <p class="text-slate-300 mb-4">Aumento en ventas en 90 días</p>
+                        <div class="space-y-2">
+                            <div class="flex items-center gap-2">
+                                <span class="text-2xl">💰</span>
+                                <span class="text-slate-300">Incremento ROI del 250%</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <span class="text-2xl">📊</span>
+                                <span class="text-slate-300">Tasa de conversión +2.5%</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <span class="text-2xl">🛒</span>
+                                <span class="text-slate-300">Carrito promedio +35%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tendencias 2026 -->
+                    <div class="bg-gradient-to-br from-purple-500/10 to-pink-500/10 backdrop-blur-lg rounded-2xl p-6 border border-purple-500/30 shadow-xl">
+                        <h2 class="text-2xl font-bold mb-4 flex items-center gap-2">
+                            ✨ Tendencias 2026 Aplicadas
+                        </h2>
+                        <div class="space-y-3">
+                            <div class="bg-slate-800/50 p-3 rounded-lg">
+                                <div class="font-semibold text-purple-300 mb-1">🤖 IA & Personalización</div>
+                                <p class="text-sm text-slate-400">Recomendaciones personalizadas y asistentes de compra AI</p>
+                            </div>
+                            <div class="bg-slate-800/50 p-3 rounded-lg">
+                                <div class="font-semibold text-pink-300 mb-1">📱 Social Commerce</div>
+                                <p class="text-sm text-slate-400">Venta directa en TikTok, Instagram y Facebook</p>
+                            </div>
+                            <div class="bg-slate-800/50 p-3 rounded-lg">
+                                <div class="font-semibold text-cyan-300 mb-1">🔍 Búsqueda por Voz & AI</div>
+                                <p class="text-sm text-slate-400">Optimización para ChatGPT, Perplexity y asistentes</p>
+                            </div>
+                            <div class="bg-slate-800/50 p-3 rounded-lg">
+                                <div class="font-semibold text-blue-300 mb-1">🎮 AR & Experiencias</div>
+                                <p class="text-sm text-slate-400">Visualización de productos en realidad aumentada</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Wins -->
+                <div class="bg-gradient-to-br from-green-500/10 to-emerald-500/10 backdrop-blur-lg rounded-2xl p-6 border border-green-500/30 shadow-xl mt-6">
+                    <h2 class="text-2xl font-bold mb-4">⚡ Quick Wins (Primeras 2 semanas)</h2>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <div class="bg-slate-800/50 p-4 rounded-lg">
+                            <div class="text-3xl mb-2">🎁</div>
+                            <div class="font-semibold mb-1">Bundle Offers</div>
+                            <p class="text-sm text-slate-400">Combos de productos complementarios con 15% descuento</p>
+                        </div>
+                        <div class="bg-slate-800/50 p-4 rounded-lg">
+                            <div class="text-3xl mb-2">🔥</div>
+                            <div class="font-semibold mb-1">Flash Sales</div>
+                            <p class="text-sm text-slate-400">Ofertas relámpago cada 48h en productos top</p>
+                        </div>
+                        <div class="bg-slate-800/50 p-4 rounded-lg">
+                            <div class="text-3xl mb-2">📧</div>
+                            <div class="font-semibold mb-1">Email Carritos Abandonados</div>
+                            <p class="text-sm text-slate-400">Serie automatizada con cupón 10% OFF</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Strategy Tab -->
+            <div id="strategy" class="tab-content">
+                <div class="grid lg:grid-cols-2 gap-6">
+                    <!-- Acquisition -->
+                    <div class="bg-slate-800/50 backdrop-blur-lg rounded-2xl p-6 border border-slate-700 shadow-xl">
+                        <h3 class="text-2xl font-bold mb-4 text-cyan-400">1️⃣ Adquisición</h3>
+                        <div class="space-y-4">
+                            <div class="border-l-4 border-cyan-500 pl-4">
+                                <h4 class="font-bold mb-2">🎯 Meta Ads + Google Shopping</h4>
+                                <p class="text-sm text-slate-400 mb-2">Campañas de Performance Max + Dynamic Ads</p>
+                                <div class="flex gap-2 flex-wrap">
+                                    <span class="text-xs px-3 py-1 bg-cyan-500/20 rounded-full">Retargeting</span>
+                                    <span class="text-xs px-3 py-1 bg-cyan-500/20 rounded-full">Lookalike</span>
+                                    <span class="text-xs px-3 py-1 bg-cyan-500/20 rounded-full">Product Feed</span>
+                                </div>
+                            </div>
+                            <div class="border-l-4 border-purple-500 pl-4">
+                                <h4 class="font-bold mb-2">🤖 IA Shopping Assistants</h4>
+                                <p class="text-sm text-slate-400 mb-2">Optimización para ChatGPT Shopping, Perplexity, Gemini</p>
+                                <div class="flex gap-2 flex-wrap">
+                                    <span class="text-xs px-3 py-1 bg-purple-500/20 rounded-full">SEO Conversacional</span>
+                                    <span class="text-xs px-3 py-1 bg-purple-500/20 rounded-full">Schema Markup</span>
+                                </div>
+                            </div>
+                            <div class="border-l-4 border-pink-500 pl-4">
+                                <h4 class="font-bold mb-2">📱 TikTok + Instagram Reels</h4>
+                                <p class="text-sm text-slate-400 mb-2">UGC + Influencer marketing + Shoppable posts</p>
+                                <div class="flex gap-2 flex-wrap">
+                                    <span class="text-xs px-3 py-1 bg-pink-500/20 rounded-full">Micro-influencers</span>
+                                    <span class="text-xs px-3 py-1 bg-pink-500/20 rounded-full">Live Shopping</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Conversion -->
+                    <div class="bg-slate-800/50 backdrop-blur-lg rounded-2xl p-6 border border-slate-700 shadow-xl">
+                        <h3 class="text-2xl font-bold mb-4 text-green-400">2️⃣ Conversión</h3>
+                        <div class="space-y-4">
+                            <div class="border-l-4 border-green-500 pl-4">
+                                <h4 class="font-bold mb-2">⚡ Optimización del Checkout</h4>
+                                <p class="text-sm text-slate-400 mb-2">Proceso simplificado + Guest checkout + múltiples pagos</p>
+                                <div class="flex gap-2 flex-wrap">
+                                    <span class="text-xs px-3 py-1 bg-green-500/20 rounded-full">1-Click Buy</span>
+                                    <span class="text-xs px-3 py-1 bg-green-500/20 rounded-full">Apple Pay</span>
+                                    <span class="text-xs px-3 py-1 bg-green-500/20 rounded-full">Afterpay</span>
+                                </div>
+                            </div>
+                            <div class="border-l-4 border-yellow-500 pl-4">
+                                <h4 class="font-bold mb-2">🎮 Gamificación</h4>
+                                <p class="text-sm text-slate-400 mb-2">Rueda de descuentos + Puntos de fidelidad + Retos</p>
+                                <div class="flex gap-2 flex-wrap">
+                                    <span class="text-xs px-3 py-1 bg-yellow-500/20 rounded-full">Spin to Win</span>
+                                    <span class="text-xs px-3 py-1 bg-yellow-500/20 rounded-full">Rewards</span>
+                                </div>
+                            </div>
+                            <div class="border-l-4 border-blue-500 pl-4">
+                                <h4 class="font-bold mb-2">🔔 Urgencia & FOMO</h4>
+                                <p class="text-sm text-slate-400 mb-2">Stock limitado + Temporizadores + Prueba social</p>
+                                <div class="flex gap-2 flex-wrap">
+                                    <span class="text-xs px-3 py-1 bg-blue-500/20 rounded-full">Countdown</span>
+                                    <span class="text-xs px-3 py-1 bg-blue-500/20 rounded-full">Reviews</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Retention -->
+                    <div class="bg-slate-800/50 backdrop-blur-lg rounded-2xl p-6 border border-slate-700 shadow-xl lg:col-span-2">
+                        <h3 class="text-2xl font-bold mb-4 text-orange-400">3️⃣ Retención & LTV</h3>
+                        <div class="grid md:grid-cols-3 gap-4">
+                            <div class="border-l-4 border-orange-500 pl-4">
+                                <h4 class="font-bold mb-2">📧 Email Marketing</h4>
+                                <ul class="text-sm text-slate-400 space-y-1">
+                                    <li>• Serie de bienvenida (3 emails)</li>
+                                    <li>• Recuperación carritos (4 emails)</li>
+                                    <li>• Post-compra + upsell</li>
+                                    <li>• Newsletter semanal ofertas</li>
+                                    <li>• Cumpleaños + aniversario</li>
+                                </ul>
+                            </div>
+                            <div class="border-l-4 border-red-500 pl-4">
+                                <h4 class="font-bold mb-2">🎁 Programa de Lealtad</h4>
+                                <ul class="text-sm text-slate-400 space-y-1">
+                                    <li>• Puntos por compra (1 punto = $1)</li>
+                                    <li>• Descuentos exclusivos members</li>
+                                    <li>• Early access nuevos productos</li>
+                                    <li>• Envío gratis a partir tier 2</li>
+                                    <li>• Referral bonuses</li>
+                                </ul>
+                            </div>
+                            <div class="border-l-4 border-purple-500 pl-4">
+                                <h4 class="font-bold mb-2">💬 WhatsApp + SMS</h4>
+                                <ul class="text-sm text-slate-400 space-y-1">
+                                    <li>• Confirmaciones pedido</li>
+                                    <li>• Ofertas personalizadas</li>
+                                    <li>• Recordatorios stock</li>
+                                    <li>• Soporte instantáneo</li>
+                                    <li>• Campañas flash exclusivas</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Calendar Tab -->
+            <div id="calendar" class="tab-content">
+                <div class="bg-slate-800/50 backdrop-blur-lg rounded-2xl p-6 border border-slate-700 shadow-xl">
+                    <h2 class="text-2xl font-bold mb-6">📅 Calendario de Campaña 90 Días</h2>
+                    
+                    <!-- Semanas 1-4 -->
+                    <div class="mb-6">
+                        <div class="bg-gradient-to-r from-cyan-500/20 to-blue-500/20 p-4 rounded-lg mb-3">
+                            <h3 class="text-xl font-bold mb-2">🚀 Mes 1: Setup & Lanzamiento</h3>
+                        </div>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="bg-slate-700/50 p-4 rounded-lg">
+                                <div class="font-bold text-cyan-400 mb-2">Semana 1-2: Fundación</div>
+                                <ul class="text-sm space-y-1 text-slate-300">
+                                    <li>✅ Configurar Google Analytics 4 + pixels</li>
+                                    <li>✅ Implementar chatbot AI + recomendaciones</li>
+                                    <li>✅ Optimizar checkout (reducir pasos)</li>
+                                    <li>✅ Crear bundles + ofertas flash</li>
+                                    <li>✅ Setup email automation flows</li>
+                                    <li>✅ Instalar app de reviews</li>
+                                </ul>
+                            </div>
+                            <div class="bg-slate-700/50 p-4 rounded-lg">
+                                <div class="font-bold text-cyan-400 mb-2">Semana 3-4: Primera Campaña</div>
+                                <ul class="text-sm space-y-1 text-slate-300">
+                                    <li>🎯 Lanzar Meta Ads (€500/semana)</li>
+                                    <li>🎯 Google Shopping Performance Max</li>
+                                    <li>🎯 Primera campaña email (20% OFF)</li>
+                                    <li>🎯 Contenido TikTok/Reels (5 por semana)</li>
+                                    <li>🎯 Activar recuperación carritos</li>
+                                    <li>🎯 Primera flash sale (48h)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Semanas 5-8 -->
+                    <div class="mb-6">
+                        <div class="bg-gradient-to-r from-purple-500/20 to-pink-500/20 p-4 rounded-lg mb-3">
+                            <h3 class="text-xl font-bold mb-2">📈 Mes 2: Escalado & Optimización</h3>
+                        </div>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="bg-slate-700/50 p-4 rounded-lg">
+                                <div class="font-bold text-purple-400 mb-2">Semana 5-6: Amplificación</div>
+                                <ul class="text-sm space-y-1 text-slate-300">
+                                    <li>📊 Analizar datos + optimizar anuncios</li>
+                                    <li>📊 Aumentar presupuesto ads (+50%)</li>
+                                    <li>📊 Lanzar campaña influencers (3-5 micro)</li>
+                                    <li>📊 A/B testing páginas producto</li>
+                                    <li>📊 Segunda flash sale + bundle nuevo</li>
+                                    <li>📊 WhatsApp marketing (opt-ins)</li>
+                                </ul>
+                            </div>
+                            <div class="bg-slate-700/50 p-4 rounded-lg">
+                                <div class="font-bold text-purple-400 mb-2">Semana 7-8: Social Commerce</div>
+                                <ul class="text-sm space-y-1 text-slate-300">
+                                    <li>🛍️ Activar TikTok Shop / Instagram Shop</li>
+                                    <li>🛍️ Primera sesión live shopping</li>
+                                    <li>🛍️ UGC campaign (clientes comparten fotos)</li>
+                                    <li>🛍️ Programa referidos (20€ descuento)</li>
+                                    <li>🛍️ Retargeting avanzado + lookalikes</li>
+                                    <li>🛍️ Newsletter especial suscriptores</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Semanas 9-12 -->
+                    <div>
+                        <div class="bg-gradient-to-r from-green-500/20 to-emerald-500/20 p-4 rounded-lg mb-3">
+                            <h3 class="text-xl font-bold mb-2">🎯 Mes 3: Maximización & Análisis</h3>
+                        </div>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="bg-slate-700/50 p-4 rounded-lg">
+                                <div class="font-bold text-green-400 mb-2">Semana 9-10: Peak Performance</div>
+                                <ul class="text-sm space-y-1 text-slate-300">
+                                    <li>🚀 Campaña mega (3 días, múltiples ofertas)</li>
+                                    <li>🚀 Colaboración influencer principal</li>
+                                    <li>🚀 Email segmentado VIP clientes</li>
+                                    <li>🚀 Lanzar programa lealtad oficial</li>
+                                    <li>🚀 Contenido AR/3D productos top</li>
+                                    <li>🚀 Push notifications estratégicas</li>
+                                </ul>
+                            </div>
+                            <div class="bg-slate-700/50 p-4 rounded-lg">
+                                <div class="font-bold text-green-400 mb-2">Semana 11-12: Análisis & Planificación</div>
+                                <ul class="text-sm space-y-1 text-slate-300">
+                                    <li>📊 Reporte completo resultados</li>
+                                    <li>📊 Identificar productos estrella</li>
+                                    <li>📊 Analizar LTV y retención</li>
+                                    <li>📊 Encuesta satisfacción clientes</li>
+                                    <li>📊 Planificar siguiente trimestre</li>
+                                    <li>📊 Ajustar estrategia basada en data</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Channels Tab -->
+            <div id="channels" class="tab-content">
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Meta Ads -->
+                    <div class="bg-gradient-to-br from-blue-500/10 to-blue-600/10 backdrop-blur-lg rounded-2xl p-6 border border-blue-500/30 shadow-xl">
+                        <div class="text-4xl mb-3">📘</div>
+                        <h3 class="text-xl font-bold mb-3">Meta Ads (FB + IG)</h3>
+                        <div class="space-y-2 text-sm">
+                            <div><span class="font-semibold">Presupuesto:</span> €2,000/mes</div>
+                            <div><span class="font-semibold">Objetivo:</span> 4x ROAS</div>
+                            <div class="mt-3 pt-3 border-t border-blue-500/30">
+                                <div class="font-semibold mb-2">Formatos:</div>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-2 py-1 bg-blue-500/20 rounded text-xs">Carousel</span>
+                                    <span class="px-2 py-1 bg-blue-500/20 rounded text-xs">Dynamic Ads</span>
+                                    <span class="px-2 py-1 bg-blue-500/20 rounded text-xs">Stories</span>
+                                    <span class="px-2 py-1 bg-blue-500/20 rounded text-xs">Reels</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Google -->
+                    <div class="bg-gradient-to-br from-red-500/10 to-orange-500/10 backdrop-blur-lg rounded-2xl p-6 border border-red-500/30 shadow-xl">
+                        <div class="text-4xl mb-3">🔍</div>
+                        <h3 class="text-xl font-bold mb-3">Google Ads</h3>
+                        <div class="space-y-2 text-sm">
+                            <div><span class="font-semibold">Presupuesto:</span> €1,500/mes</div>
+                            <div><span class="font-semibold">Objetivo:</span> CPA < €25</div>
+                            <div class="mt-3 pt-3 border-t border-red-500/30">
+                                <div class="font-semibold mb-2">Campañas:</div>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-2 py-1 bg-red-500/20 rounded text-xs">Shopping</span>
+                                    <span class="px-2 py-1 bg-red-500/20 rounded text-xs">Search</span>
+                                    <span class="px-2 py-1 bg-red-500/20 rounded text-xs">Performance Max</span>
+                                    <span class="px-2 py-1 bg-red-500/20 rounded text-xs">Display</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TikTok -->
+                    <div class="bg-gradient-to-br from-pink-500/10 to-purple-500/10 backdrop-blur-lg rounded-2xl p-6 border border-pink-500/30 shadow-xl">
+                        <div class="text-4xl mb-3">🎵</div>
+                        <h3 class="text-xl font-bold mb-3">TikTok + Influencers</h3>
+                        <div class="space-y-2 text-sm">
+                            <div><span class="font-semibold">Presupuesto:</span> €1,000/mes</div>
+                            <div><span class="font-semibold">Objetivo:</span> 50k views/semana</div>
+                            <div class="mt-3 pt-3 border-t border-pink-500/30">
+                                <div class="font-semibold mb-2">Estrategia:</div>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-2 py-1 bg-pink-500/20 rounded text-xs">UGC</span>
+                                    <span class="px-2 py-1 bg-pink-500/20 rounded text-xs">Unboxing</span>
+                                    <span class="px-2 py-1 bg-pink-500/20 rounded text-xs">Reviews</span>
+                                    <span class="px-2 py-1 bg-pink-500/20 rounded text-xs">Live Shop</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="bg-gradient-to-br from-green-500/10 to-emerald-500/10 backdrop-blur-lg rounded-2xl p-6 border border-green-500/30 shadow-xl">
+                        <div class="text-4xl mb-3">📧</div>
+                        <h3 class="text-xl font-bold mb-3">Email Marketing</h3>
+                        <div class="space-y-2 text-sm">
+                            <div><span class="font-semibold">Lista:</span> Crecimiento 20%/mes</div>
+                            <div><span class="font-semibold">Open Rate:</span> > 25%</div>
+                            <div class="mt-3 pt-3 border-t border-green-500/30">
+                                <div class="font-semibold mb-2">Flujos:</div>
+                                <div class="space-y-1">
+                                    <div>• Bienvenida (3 emails)</div>
+                                    <div>• Carrito (4 emails)</div>
+                                    <div>• Post-compra</div>
+                                    <div>• Win-back</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SEO -->
+                    <div class="bg-gradient-to-br from-yellow-500/10 to-orange-500/10 backdrop-blur-lg rounded-2xl p-6 border border-yellow-500/30 shadow-xl">
+                        <div class="text-4xl mb-3">🔎</div>
+                        <h3 class="text-xl font-bold mb-3">SEO + Content</h3>
+                        <div class="space-y-2 text-sm">
+                            <div><span class="font-semibold">Objetivo:</span> +100% tráfico orgánico</div>
+                            <div><span class="font-semibold">Keywords:</span> 50 principales</div>
+                            <div class="mt-3 pt-3 border-t border-yellow-500/30">
+                                <div class="font-semibold mb-2">Acciones:</div>
+                                <div class="space-y-1">
+                                    <div>• Blog técnico semanal</div>
+                                    <div>• Guías de compra</div>
+                                    <div>• Reviews productos</div>
+                                    <div>• Comparativas</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- WhatsApp -->
+                    <div class="bg-gradient-to-br from-teal-500/10 to-cyan-500/10 backdrop-blur-lg rounded-2xl p-6 border border-teal-500/30 shadow-xl">
+                        <div class="text-4xl mb-3">💬</div>
+                        <h3 class="text-xl font-bold mb-3">WhatsApp Business</h3>
+                        <div class="space-y-2 text-sm">
+                            <div><span class="font-semibold">Suscriptores:</span> 500+/mes</div>
+                            <div><span class="font-semibold">CTR:</span> > 40%</div>
+                            <div class="mt-3 pt-3 border-t border-teal-500/30">
+                                <div class="font-semibold mb-2">Uso:</div>
+                                <div class="space-y-1">
+                                    <div>• Ofertas exclusivas</div>
+                                    <div>• Soporte 24/7</div>
+                                    <div>• Seguimiento pedidos</div>
+                                    <div>• Flash sales</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Presupuesto Total -->
+                <div class="mt-6 bg-gradient-to-r from-purple-500/20 to-pink-500/20 backdrop-blur-lg rounded-2xl p-6 border border-purple-500/30 shadow-xl">
+                    <h3 class="text-2xl font-bold mb-4">💰 Inversión Total Mensual</h3>
+                    <div class="grid md:grid-cols-4 gap-4">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-purple-400">€4,500</div>
+                            <div class="text-sm text-slate-400">Paid Ads</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-pink-400">€500</div>
+                            <div class="text-sm text-slate-400">Herramientas</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-cyan-400">€1,000</div>
+                            <div class="text-sm text-slate-400">Contenido</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-green-400">€6,000</div>
+                            <div class="text-sm text-slate-400">Total</div>
+                        </div>
+                    </div>
+                    <div class="mt-4 text-center text-slate-300">
+                        ROI Esperado: <span class="font-bold text-green-400">4.5x</span> = <span class="font-bold text-green-400">€27,000</span> en ventas mensuales
+                    </div>
+                </div>
+            </div>
+
+            <!-- KPIs Tab -->
+            <div id="kpis" class="tab-content">
+                <div class="space-y-6">
+                    <!-- KPIs Principales -->
+                    <div class="bg-slate-800/50 backdrop-blur-lg rounded-2xl p-6 border border-slate-700 shadow-xl">
+                        <h2 class="text-2xl font-bold mb-6">📊 KPIs Clave a Monitorear</h2>
+                        
+                        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                            <!-- Adquisición -->
+                            <div>
+                                <h3 class="text-lg font-bold text-cyan-400 mb-3">🎯 Adquisición</h3>
+                                <div class="space-y-3">
+                                    <div class="bg-slate-700/50 p-3 rounded-lg">
+                                        <div class="text-sm text-slate-400">CAC (Costo Adquisición)</div>
+                                        <div class="text-xl font-bold">< €30</div>
+                                        <div class="text-xs text-green-400">Meta: reducir 20%</div>
+                                    </div>
+                                    <div class="bg-slate-700/50 p-3 rounded-lg">
+                                        <div class="text-sm text-slate-400">CTR Anuncios</div>
+                                        <div class="text-xl font-bold">> 2.5%</div>
+                                        <div class="text-xs text-green-400">Industria: 1.8%</div>
+                                    </div>
+                                    <div class="bg-slate-700/50 p-3 rounded-lg">
+                                        <div class="text-sm text-slate-400">Tráfico Mensual</div>
+                                        <div class="text-xl font-bold">+35%</div>
+                                        <div class="text-xs text-green-400">De 10k a 13.5k</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Conversión -->
+                            <div>
+                                <h3 class="text-lg font-bold text-green-400 mb-3">💰 Conversión</h3>
+                                <div class="space-y-3">
+                                    <div class="bg-slate-700/50 p-3 rounded-lg">
+                                        <div class="text-sm text-slate-400">Tasa de Conversión</div>
+                                        <div class="text-xl font-bold">3.5%</div>
+                                        <div class="text-xs text-green-400">+40% vs actual (2.5%)</div>
+                                    </div>
+                                    <div class="bg-slate-700/50 p-3 rounded-lg">
+                                        <div class="text-sm text-slate-400">AOV (Ticket Promedio)</div>
+                                        <div class="text-xl font-bold">€180</div>
+                                        <div class="text-xs text-green-400">+35% con bundles</div>
+                                    </div>
+                                    <div class="bg-slate-700/50 p-3 rounded-lg">
+                                        <div class="text-sm text-slate-400">Carritos Recuperados</div>
+                                        <div class="text-xl font-bold">25%</div>
+                                        <div class="text-xs text-green-400">De 70% abandono</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Retención -->
+                            <div>
+                                <h3 class="text-lg font-bold text-purple-400 mb-3">🔄 Retención</h3>
+                                <div class="space-y-3">
+                                    <div class="bg-slate-700/50 p-3 rounded-lg">
+                                        <div class="text-sm text-slate-400">Customer LTV</div>
+                                        <div class="text-xl font-bold">€450</div>
+                                        <div class="text-xs text-green-400">2.5 compras/cliente</div>
+                                    </div>
+                                    <div class="bg-slate-700/50 p-3 rounded-lg">
+                                        <div class="text-sm text-slate-400">Repeat Purchase Rate</div>
+                                        <div class="text-xl font-bold">35%</div>
+                                        <div class="text-xs text-green-400">En 90 días</div>
+                                    </div>
+                                    <div class="bg-slate-700/50 p-3 rounded-lg">
+                                        <div class="text-sm text-slate-400">Email Engagement</div>
+                                        <div class="text-xl font-bold">28%</div>
+                                        <div class="text-xs text-green-400">Open rate promedio</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ROAS por Canal -->
+                    <div class="bg-slate-800/50 backdrop-blur-lg rounded-2xl p-6 border border-slate-700 shadow-xl">
+                        <h2 class="text-2xl font-bold mb-6">💸 ROAS Objetivo por Canal</h2>
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-4">
+                                <div class="w-40 font-semibold">Meta Ads</div>
+                                <div class="flex-1 bg-slate-700 rounded-full h-8 overflow-hidden">
+                                    <div class="bg-gradient-to-r from-blue-500 to-cyan-500 h-full flex items-center justify-end pr-3 text-sm font-bold" style="width: 80%">
+                                        4.0x
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <div class="w-40 font-semibold">Google Ads</div>
+                                <div class="flex-1 bg-slate-700 rounded-full h-8 overflow-hidden">
+                                    <div class="bg-gradient-to-r from-red-500 to-orange-500 h-full flex items-center justify-end pr-3 text-sm font-bold" style="width: 90%">
+                                        4.5x
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <div class="w-40 font-semibold">TikTok Ads</div>
+                                <div class="flex-1 bg-slate-700 rounded-full h-8 overflow-hidden">
+                                    <div class="bg-gradient-to-r from-pink-500 to-purple-500 h-full flex items-center justify-end pr-3 text-sm font-bold" style="width: 70%">
+                                        3.5x
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <div class="w-40 font-semibold">Email Marketing</div>
+                                <div class="flex-1 bg-slate-700 rounded-full h-8 overflow-hidden">
+                                    <div class="bg-gradient-to-r from-green-500 to-emerald-500 h-full flex items-center justify-end pr-3 text-sm font-bold" style="width: 100%">
+                                        8.0x
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <div class="w-40 font-semibold">Influencers</div>
+                                <div class="flex-1 bg-slate-700 rounded-full h-8 overflow-hidden">
+                                    <div class="bg-gradient-to-r from-yellow-500 to-orange-500 h-full flex items-center justify-end pr-3 text-sm font-bold" style="width: 60%">
+                                        3.0x
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Checklist Semanal -->
+                    <div class="bg-gradient-to-br from-orange-500/10 to-red-500/10 backdrop-blur-lg rounded-2xl p-6 border border-orange-500/30 shadow-xl">
+                        <h2 class="text-2xl font-bold mb-4">✅ Checklist de Seguimiento Semanal</h2>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="space-y-2">
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="checkbox" class="w-5 h-5 rounded">
+                                    <span>Revisar ROAS de todas las campañas</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="checkbox" class="w-5 h-5 rounded">
+                                    <span>Optimizar anuncios bajo rendimiento</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="checkbox" class="w-5 h-5 rounded">
+                                    <span>Analizar tasas de conversión</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="checkbox" class="w-5 h-5 rounded">
+                                    <span>Revisar carritos abandonados</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="checkbox" class="w-5 h-5 rounded">
+                                    <span>Verificar email performance</span>
+                                </label>
+                            </div>
+                            <div class="space-y-2">
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="checkbox" class="w-5 h-5 rounded">
+                                    <span>Publicar contenido social (5 posts)</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="checkbox" class="w-5 h-5 rounded">
+                                    <span>Responder reviews y comentarios</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="checkbox" class="w-5 h-5 rounded">
+                                    <span>Actualizar inventario flash sales</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="checkbox" class="w-5 h-5 rounded">
+                                    <span>Testing A/B páginas clave</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="checkbox" class="w-5 h-5 rounded">
+                                    <span>Reportar métricas a equipo</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="mt-8 text-center text-slate-400 text-sm">
+            <p>💡 Esta campaña integra las últimas tendencias de ecommerce 2026: IA, social commerce, AR y personalización</p>
+            <p class="mt-2">Adaptable según resultados y necesidades específicas de tu negocio</p>
+        </div>
+    </div>
+
+    <script>
+        function switchTab(tabName) {
+            // Hide all tabs
+            document.querySelectorAll('.tab-content').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            
+            // Remove active state from all buttons
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('bg-gradient-to-r', 'from-cyan-500', 'to-blue-600', 'text-white');
+                btn.classList.add('bg-slate-700', 'text-slate-300');
+            });
+            
+            // Show selected tab
+            document.getElementById(tabName).classList.add('active');
+            
+            // Highlight active button
+            event.target.classList.remove('bg-slate-700', 'text-slate-300');
+            event.target.classList.add('bg-gradient-to-r', 'from-cyan-500', 'to-blue-600', 'text-white');
+        }
+    </script>
+</body>
+</html>
